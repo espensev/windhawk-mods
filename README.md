@@ -8,9 +8,9 @@ Move the whole notification area to the left end of a horizontal Windows 11 task
 
 ![The Windows right-hand tray and the mirrored left-hand tray](https://raw.githubusercontent.com/espensev/windhawk-mods/a23b96de1e5bfd1292617792af43d737c9647234/taskbar-tray-side-1.3.3.png)
 
-**Version 1.3.3** by `sev` is submitted for catalog review under the ID `taskbar-tray-side`. The MIT-licensed source includes the settings and usage notes. [Submitted source](https://github.com/espensev/windhawk-mods/blob/ed7049998276731fc01514ec862e59c6985d463f/mods/taskbar-tray-side.wh.cpp) · [Raw source for the Windhawk editor](https://raw.githubusercontent.com/espensev/windhawk-mods/ed7049998276731fc01514ec862e59c6985d463f/mods/taskbar-tray-side.wh.cpp) · [Review and publication status in PR #8257](https://github.com/ramensoftware/windhawk-mods/pull/8257)
+**Version 1.3.3** by `sev` is submitted for catalog review under the ID `taskbar-tray-side`. The MIT-licensed source includes the settings and usage notes. [Submitted source](https://github.com/espensev/windhawk-mods/blob/b2fd66086f32945c172cff45cd840bbde2210e63/mods/taskbar-tray-side.wh.cpp) · [Raw source for the Windhawk editor](https://raw.githubusercontent.com/espensev/windhawk-mods/b2fd66086f32945c172cff45cd840bbde2210e63/mods/taskbar-tray-side.wh.cpp) · [Review and publication status in PR #8257](https://github.com/ramensoftware/windhawk-mods/pull/8257)
 
-Quick Settings and Notification Center follow the tray on displays where Windows exposes a native tray position. On other displays, Windows chooses the flyout position. If you use a local copy, disable it before enabling the catalog version.
+Quick Settings and Notification Center can follow the tray on displays where Windows exposes a native tray position. Turn **Move shell flyouts with the tray** off to let Windows or Shell Flyout Positions handle those panels. The hidden-icons overflow still follows the tray. If you use a local copy, disable it before enabling the catalog version.
 
 ## Translucent Windows
 
